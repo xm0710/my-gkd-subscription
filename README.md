@@ -4,22 +4,22 @@
 
 ## 订阅地址
 
-在 GKD 中添加以下 Raw 地址：
-
-```text
-https://raw.githubusercontent.com/xm0710/my-gkd-subscription/main/dist/gkd.json5
-```
-
-如果 GitHub Raw 访问不稳定，可使用 jsDelivr 镜像：
+国内网络优先使用 jsDelivr 地址：
 
 ```text
 https://fastly.jsdelivr.net/gh/xm0710/my-gkd-subscription@main/dist/gkd.json5
 ```
 
+GitHub Raw 备用地址：
+
+```text
+https://raw.githubusercontent.com/xm0710/my-gkd-subscription/main/dist/gkd.json5
+```
+
 版本检查文件：
 
 ```text
-https://raw.githubusercontent.com/xm0710/my-gkd-subscription/main/dist/gkd.version.json5
+https://fastly.jsdelivr.net/gh/xm0710/my-gkd-subscription@main/dist/gkd.version.json5
 ```
 
 ## 当前内容

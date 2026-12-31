@@ -1,14 +1,14 @@
 // 我的 GKD 整合订阅
-// 生成时间: 2026/12/31 12:01:30
+// 生成时间: 2026/12/31 12:03:17
 // 底包: GKD整合订阅 (id=957134, version=1798233413)
 // 参考旧包: AIsouler的GKD订阅-已停止维护 (id=666, version=406)
 // 说明: 为避免同界面重复点击，未机械追加旧包同名/已改名规则；旧原文保留在 sources 目录。
 {
   "id": 2026123101,
   "name": "我的GKD整合订阅",
-  "version": 1798689690,
+  "version": 1798689797,
   "author": "NIGHTMARE local merge",
-  "updateUrl": "https://raw.githubusercontent.com/xm0710/my-gkd-subscription/main/dist/gkd.json5",
+  "updateUrl": "https://fastly.jsdelivr.net/gh/xm0710/my-gkd-subscription@main/dist/gkd.json5",
   "checkUpdateUrl": "./gkd.version.json5",
   "categories": [
     {
